@@ -1,3 +1,8 @@
+https://play.google.com/store/apps/details?id=com.floriandraschbacher.reversetethering.free&hl=en
+http://fdmobileinventions.blogspot.com/p/reversetethering-server.html
+
+
+
 Phone -> Raspberry Pi -> Tablets
 
 ## Phone -> Raspberry Pi
