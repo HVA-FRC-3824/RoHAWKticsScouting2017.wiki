@@ -5,6 +5,7 @@
 * What are the ways to keep the opponent from scoring?
 * What are the priorities for qualifications?
 * What are the priorities for eliminations?
+* What are the priorities for worlds?
 * What previous games are similar to this year's game?
 * What teams did well in those years specifically for the part that is similar?
 
