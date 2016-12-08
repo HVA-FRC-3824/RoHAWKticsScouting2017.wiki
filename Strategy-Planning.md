@@ -1,4 +1,4 @@
-## Kickoff (Entire team)
+## Kickoff (Entire team) - Led by Strategy
 * What are the ways to score?
 * How difficult is each of these ways to score?
 * sort based on points:difficulty
