@@ -2,7 +2,7 @@
 * What are the ways to score?
 * How difficult is each of these ways to score?
 * sort based on points:difficulty
-* What are the ways to keep the opponent from scoring?
+* Are there any ways to keep the opponent from scoring (chokeholds)?
 * What are the priorities for qualifications?
 * What are the priorities for eliminations?
 * What are the priorities for worlds?
