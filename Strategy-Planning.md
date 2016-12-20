@@ -1,13 +1,19 @@
 ## Kickoff (Entire team) - Led by Strategy
 * What are the ways to score?
 * How difficult is each of these ways to score?
+  * 1-5 ranking (Maybe 1-10)
 * sort based on points:difficulty
 * Are there any ways to keep the opponent from scoring (chokeholds)?
 * What are the priorities for qualifications?
 * What are the priorities for eliminations?
 * What are the priorities for worlds?
 * What previous games are similar to this year's game?
+  * What parts?
 * What teams did well in those years specifically for the part that is similar?
+  * Einstein Teams
+* What did they do that caused them to be successful?
+  * Strategy
+  * Mechanisms
 
 ## Drive Team
 * What do you want to know before each match about our partners?
