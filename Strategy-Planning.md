@@ -4,6 +4,9 @@
   * 1-5 ranking (Maybe 1-10)
 * sort based on points:difficulty
 * Are there any ways to keep the opponent from scoring (chokeholds)?
+* What are the ways to defend?
+* What are ways to get around said defense?
+* Are there ways to score that cannot be defended?
 * What are the priorities for qualifications?
 * What are the priorities for eliminations?
 * What are the priorities for worlds?
