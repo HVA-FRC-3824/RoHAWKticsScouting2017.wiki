@@ -8,8 +8,14 @@
 * What are ways to get around said defense?
 * Are there ways to score that cannot be defended?
 * What are the priorities for qualifications?
+  * Ways to rank well
+  * Ways to stand out to other teams
 * What are the priorities for eliminations?
+  * Differences from qualification priorities?
+  * How to win/advance to the next level?
 * What are the priorities for worlds?
+  * Differences from regional?
+  * Einstein?
 * What previous games are similar to this year's game?
   * What parts?
 * What teams did well in those years specifically for the part that is similar?
