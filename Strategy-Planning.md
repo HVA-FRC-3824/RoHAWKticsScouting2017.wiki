@@ -7,6 +7,7 @@
 * What are the ways to defend?
 * What are ways to get around said defense?
 * Are there ways to score that cannot be defended?
+* What constraints do these ways to score place on the robot?
 * What are the priorities for qualifications?
   * Ways to rank well
   * Ways to stand out to other teams
