@@ -13,7 +13,10 @@
 * What constraints do these ways to score place on the robot?
 
 ### Autonomous
-* What is maximum possible score for autonomous?
+* What is the maximum possible score for autonomous?
+
+### Endgame
+* What is the maximum possible score for the endgame?
 
 ### Priorities
 * What are the priorities for qualifications?
